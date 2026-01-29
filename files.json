@@ -1,0 +1,125 @@
+[
+  {
+    "name": "Economics",
+    "type": "directory",
+    "path": "Files/Economics",
+    "children": [
+      {
+        "name": "孔门理财学-孔子及其学派的经济思想(陈焕章).epub",
+        "type": "file",
+        "path": "Files/Economics/孔门理财学-孔子及其学派的经济思想(陈焕章).epub",
+        "size": 782330,
+        "extension": ".epub",
+        "lastModified": "2026-01-29T09:56:04.731Z"
+      },
+      {
+        "name": "小岛经济学鱼、美元和经济的故事 (Peter D. Schiff, Andrew J. Schiff ).epub",
+        "type": "file",
+        "path": "Files/Economics/小岛经济学鱼、美元和经济的故事 (Peter D. Schiff, Andrew J. Schiff ).epub",
+        "size": 9722700,
+        "extension": ".epub",
+        "lastModified": "2026-01-29T09:56:04.743Z"
+      },
+      {
+        "name": "财富、贫穷与政治.pdf",
+        "type": "file",
+        "path": "Files/Economics/财富、贫穷与政治.pdf",
+        "size": 1903000,
+        "extension": ".pdf",
+        "lastModified": "2026-01-29T09:56:04.750Z"
+      }
+    ]
+  },
+  {
+    "name": "GreatWork",
+    "type": "directory",
+    "path": "Files/GreatWork",
+    "children": [
+      {
+        "name": "三民主義評注版.pdf",
+        "type": "file",
+        "path": "Files/GreatWork/三民主義評注版.pdf",
+        "size": 9146754,
+        "extension": ".pdf",
+        "lastModified": "2026-01-29T09:56:04.785Z"
+      },
+      {
+        "name": "人妻约会指南.pdf",
+        "type": "file",
+        "path": "Files/GreatWork/人妻约会指南.pdf",
+        "size": 2994034,
+        "extension": ".pdf",
+        "lastModified": "2026-01-29T09:56:04.794Z"
+      },
+      {
+        "name": "新四書章句集注.pdf",
+        "type": "file",
+        "path": "Files/GreatWork/新四書章句集注.pdf",
+        "size": 11620383,
+        "extension": ".pdf",
+        "lastModified": "2026-01-29T09:56:04.839Z"
+      }
+    ]
+  },
+  {
+    "name": "Math",
+    "type": "directory",
+    "path": "Files/Math",
+    "children": [
+      {
+        "name": "普林斯顿概率论读本 (Steven J. Miller).pdf",
+        "type": "file",
+        "path": "Files/Math/普林斯顿概率论读本 (Steven J. Miller).pdf",
+        "size": 17835715,
+        "extension": ".pdf",
+        "lastModified": "2026-01-29T09:56:04.904Z"
+      }
+    ]
+  },
+  {
+    "name": "Politics",
+    "type": "directory",
+    "path": "Files/Politics",
+    "children": [
+      {
+        "name": "the-dictators-handbook.pdf",
+        "type": "file",
+        "path": "Files/Politics/the-dictators-handbook.pdf",
+        "size": 1892611,
+        "extension": ".pdf",
+        "lastModified": "2026-01-29T09:56:04.913Z"
+      }
+    ]
+  },
+  {
+    "name": "Ruism",
+    "type": "directory",
+    "path": "Files/Ruism",
+    "children": [
+      {
+        "name": "四书章句集注.pdf",
+        "type": "file",
+        "path": "Files/Ruism/四书章句集注.pdf",
+        "size": 13998060,
+        "extension": ".pdf",
+        "lastModified": "2026-01-29T09:56:04.977Z"
+      },
+      {
+        "name": "政学私言 (钱穆).pdf",
+        "type": "file",
+        "path": "Files/Ruism/政学私言 (钱穆).pdf",
+        "size": 7189690,
+        "extension": ".pdf",
+        "lastModified": "2026-01-29T09:56:04.999Z"
+      },
+      {
+        "name": "爱有差等：先秦儒家与华夏制度文明的构建 (李竞恒).pdf",
+        "type": "file",
+        "path": "Files/Ruism/爱有差等：先秦儒家与华夏制度文明的构建 (李竞恒).pdf",
+        "size": 9627254,
+        "extension": ".pdf",
+        "lastModified": "2026-01-29T09:56:05.036Z"
+      }
+    ]
+  }
+]
